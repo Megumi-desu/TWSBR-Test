@@ -1,0 +1,45 @@
+{
+	"folders": [
+		{
+			"name": "Testing-TWSBR",
+			"path": "."
+		}
+	],
+	"settings": {
+		"idf.currentSetup": "C:\\esp\\v6.0.2\\esp-idf",
+		"idf.customExtraVars": {
+			"IDF_TARGET": "esp32"
+		},
+		"idf.port": "detect",
+		"idf.flashType": "UART",
+		"idf.monitorBaudRate": "115200",
+
+		"C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json",
+		"C_Cpp.default.cStandard": "gnu17",
+
+		"files.encoding": "utf8",
+		"files.trimTrailingWhitespace": true,
+		"files.insertFinalNewline": true,
+		"files.associations": {
+			"*.h": "c",
+			"sdkconfig*": "properties"
+		},
+		"search.exclude": {
+			"build/**": true
+		},
+
+		"terminal.integrated.profiles.windows": {
+			"ESP-IDF v6.0.2 (cmd)": {
+				"path": "C:\\Windows\\System32\\cmd.exe",
+				"args": ["/k", "C:\\esp\\v6.0.2\\esp-idf\\export.bat"]
+			}
+		},
+		"terminal.integrated.defaultProfile.windows": "ESP-IDF v6.0.2 (cmd)"
+	},
+	"extensions": {
+		"recommendations": [
+			"espressif.esp-idf-extension",
+			"ms-vscode.cpptools"
+		]
+	}
+}
